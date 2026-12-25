@@ -1,21 +1,20 @@
 {
  "alert_day": "2026-12-25",
  "alerts_today": 0,
- "chain_idx": 2,
+ "chain_idx": 0,
  "credit_month": "2026-12",
- "credits_used": 680,
+ "credits_used": 690,
  "hot_list": [
+  "HttDe6BsDc3y58owhqayQmERsNmWnRzFvDEwJYmxGAx3",
   "4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
-  "5Jm4GnWPt62kphmhEET6rjzzFjvsfNxNqdpEuGwp2U9q",
-  "CD5HDt23sjGud5VTWsv51BMPey2Qf9qH5cyswWmjBDdq",
-  "HttDe6BsDc3y58owhqayQmERsNmWnRzFvDEwJYmxGAx3"
+  "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5"
  ],
  "last_alert": {
   "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5": 1796830432.5505736,
   "9R27f7ibnqi9jfk5LdWHRhX7faJBPPZyr5Va35RYWwoo": 1787182804.997324,
   "CD5HDt23sjGud5VTWsv51BMPey2Qf9qH5cyswWmjBDdq": 1794151029.1398664
  },
- "last_full_scan": 1798183939.0399292,
+ "last_full_scan": 1798211664.6259418,
  "last_heartbeat": 1798183954.0673401,
  "last_mature": 60,
  "last_reminder": 1798183953.7134492,
@@ -108,12 +107,13 @@
     135,
     46,
     5,
-    8
+    8,
+    5
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 638243.7113,
+   "last_liq": 759223.7645,
    "last_try": "2026-11-26T15:24:42+00:00",
    "mint": "0xb200000000000000000000f720c26062bc3067da",
    "name": "TTWOc / USDC 0.05%",
@@ -159,10 +159,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "base",
-   "last_age_h": 177.60000000000002,
+   "last_age_h": 187.2,
    "last_candles": 0,
    "last_liq": 53147.2738,
    "last_try": "2026-12-17T21:03:19+00:00",
@@ -258,12 +259,13 @@
     83,
     33,
     38,
-    22
+    22,
+    56
    ],
    "chain": "base",
-   "last_age_h": 1053.6,
+   "last_age_h": 1060.8000000000002,
    "last_candles": 0,
-   "last_liq": 316507.4616,
+   "last_liq": 328825.4101,
    "last_try": "2026-11-26T15:24:42+00:00",
    "mint": "0xb2000000000000000000006f944897540579d3f2",
    "name": "HOODc / USDC 0.009%",
@@ -357,12 +359,13 @@
     105,
     64,
     100,
-    64
+    64,
+    115
    ],
    "chain": "base",
-   "last_age_h": 2107.2,
+   "last_age_h": 2114.3999999999996,
    "last_candles": 0,
-   "last_liq": 685880.7289,
+   "last_liq": 674987.2489,
    "last_try": "2026-11-26T15:24:42+00:00",
    "mint": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
    "name": "xdp / USDC 0.01%",
@@ -456,12 +459,13 @@
     50,
     9,
     8,
-    0
+    0,
+    57
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 318371.2631,
+   "last_liq": 327069.239,
    "last_try": "2026-11-26T15:24:43+00:00",
    "mint": "0xb20000000000000000000043a599976181bcf336",
    "name": "HIMSc / USDC 0.05%",
@@ -555,12 +559,13 @@
     142,
     17,
     9,
-    4
+    4,
+    32
    ],
    "chain": "base",
-   "last_age_h": 1533.6,
+   "last_age_h": 1540.8000000000002,
    "last_candles": 0,
-   "last_liq": 352484.8063,
+   "last_liq": 360293.357,
    "last_try": "2026-11-26T15:24:43+00:00",
    "mint": "0xb200000000000000000000347afba223d7b6b63c",
    "name": "ORCLc / USDC 0.06%",
@@ -654,12 +659,13 @@
     29,
     5,
     6,
-    3
+    3,
+    0
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 313985.3102,
+   "last_liq": 285730.0467,
    "last_try": "2026-11-26T23:57:58+00:00",
    "mint": "0xb20000000000000000000058b8c947e44011dfe6",
    "name": "NFLXc / USDC 0.055%",
@@ -672,7 +678,6 @@
    "baseline": null,
    "baseline_ts": null,
    "buyer_hist": [
-    1,
     0,
     0,
     0,
@@ -1007,10 +1012,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "base",
-   "last_age_h": 2695.2,
+   "last_age_h": 2702.3999999999996,
    "last_candles": 0,
    "last_liq": 6481.8388,
    "last_try": "2026-09-04T01:19:00+00:00",
@@ -1363,7 +1369,7 @@
     0
    ],
    "chain": "base",
-   "last_age_h": 2654.3999999999996,
+   "last_age_h": 2661.6000000000004,
    "last_candles": 0,
    "last_liq": 29017.1319,
    "last_try": "2026-09-05T18:11:20+00:00",
@@ -1459,12 +1465,13 @@
     197,
     122,
     122,
-    86
+    86,
+    200
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 241812.128,
+   "last_liq": 241962.0372,
    "last_try": "2026-11-26T05:11:42+00:00",
    "mint": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
    "name": "SOL / USDC 0.012%",
@@ -1494,10 +1501,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "bsc",
-   "last_age_h": 105.60000000000001,
+   "last_age_h": 112.80000000000001,
    "last_candles": 0,
    "last_liq": 43473.25,
    "last_try": "2026-12-20T22:31:15+00:00",
@@ -1593,12 +1601,13 @@
     88,
     17,
     5,
-    9
+    9,
+    13
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 144567.2339,
+   "last_liq": 152540.5993,
    "last_try": "2026-11-26T23:57:59+00:00",
    "mint": "0xb2000000000000000000007d16372840df4dabbe",
    "name": "PLTRc / USDC 0.066%",
@@ -1755,33 +1764,16 @@
     0,
     0,
     0,
-    0
+    0,
+    1
    ],
    "chain": "base",
-   "last_age_h": 1137.6,
+   "last_age_h": 1144.8000000000002,
    "last_candles": 0,
-   "last_liq": 12480.5701,
+   "last_liq": 12289.1685,
    "last_try": "2026-11-07T22:20:22+00:00",
    "mint": "0xf561c655d841a715fa1ab73e8d33225558e5cba3",
    "name": "IRLING / WETH",
-   "src": "new",
-   "tries": 0
-  },
-  "0xb4af0eca92d1d5ef34f2b73269357e897595ccca77a6402aaa3d633fb4fb78f2": {
-   "added": "2026-12-25T07:32:20+00:00",
-   "attempts": 1,
-   "baseline": null,
-   "baseline_ts": null,
-   "buyer_hist": [
-    39
-   ],
-   "chain": "base",
-   "last_age_h": 0.0,
-   "last_candles": 0,
-   "last_liq": 41212.3165,
-   "last_try": "2026-12-25T07:32:21+00:00",
-   "mint": "0xa25123a5a62cdf5bd3e161866c3b6a1196d1cd97",
-   "name": "2099 / ETH 1%",
    "src": "new",
    "tries": 0
   },
@@ -1791,7 +1783,6 @@
    "baseline": null,
    "baseline_ts": null,
    "buyer_hist": [
-    3,
     3,
     3,
     3,
@@ -2126,12 +2117,13 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "base",
-   "last_age_h": 2433.6000000000004,
+   "last_age_h": 2440.8,
    "last_candles": 0,
-   "last_liq": 7399.3316,
+   "last_liq": 7441.4399,
    "last_try": "2026-09-14T22:33:07+00:00",
    "mint": "0xb2000000000000000000005a0c125da6cf531d01",
    "name": "BRAINARM / ETH",
@@ -2312,10 +2304,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "base",
-   "last_age_h": 1284.0,
+   "last_age_h": 1293.6,
    "last_candles": 0,
    "last_liq": 14933.1754,
    "last_try": "2026-11-01T18:49:56+00:00",
@@ -2411,12 +2404,13 @@
     221,
     106,
     101,
-    94
+    94,
+    172
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 410826.907,
+   "last_liq": 408812.876,
    "last_try": "2026-11-26T05:11:42+00:00",
    "mint": "0xb20000000000000000000078ee7ce2fe4908108c",
    "name": "NVDAc / WETH 0.058%",
@@ -2510,12 +2504,13 @@
     90,
     35,
     44,
-    17
+    17,
+    18
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 383685.1268,
+   "last_liq": 1094581.4798,
    "last_try": "2026-11-26T23:57:59+00:00",
    "mint": "0xb2000000000000000000008501b13360000cb2ec",
    "name": "cbZEC / USDC 0.164%",
@@ -2803,10 +2798,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "bsc",
-   "last_age_h": 1742.3999999999999,
+   "last_age_h": 1749.6000000000001,
    "last_candles": 0,
    "last_liq": 19281.6257,
    "last_try": "2026-10-13T18:10:08+00:00",
@@ -2902,34 +2898,17 @@
     91,
     60,
     46,
-    33
+    33,
+    85
    ],
    "chain": "base",
-   "last_age_h": 1540.8000000000002,
+   "last_age_h": 1548.0,
    "last_candles": 0,
-   "last_liq": 231746.5838,
+   "last_liq": 229757.568,
    "last_try": "2026-11-27T08:07:44+00:00",
    "mint": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
    "name": "SOL / WETH 0.025%",
    "src": "top3",
-   "tries": 0
-  },
-  "0xf73cd431b104c3f33376a593cc536c67a608e6c9800b197593b2504efff7c19d": {
-   "added": "2026-12-25T07:32:20+00:00",
-   "attempts": 1,
-   "baseline": null,
-   "baseline_ts": null,
-   "buyer_hist": [
-    20
-   ],
-   "chain": "base",
-   "last_age_h": 0.0,
-   "last_candles": 0,
-   "last_liq": 16237.4477,
-   "last_try": "2026-12-25T07:32:20+00:00",
-   "mint": "0xb687f6c08f1e034c129a9d821c76aa71805af251",
-   "name": "JELLYT / ETH 1%",
-   "src": "new",
    "tries": 0
   },
   "0xf9088c9d2da1b2c450c23b657285b8439e0a9b66": {
@@ -2938,7 +2917,6 @@
    "baseline": null,
    "baseline_ts": null,
    "buyer_hist": [
-    1,
     0,
     0,
     0,
@@ -2972,6 +2950,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -3276,9 +3255,9 @@
     0
    ],
    "chain": "bsc",
-   "last_age_h": 2407.2,
+   "last_age_h": 2414.3999999999996,
    "last_candles": 0,
-   "last_liq": 14756.0872,
+   "last_liq": 14716.3329,
    "last_try": "2026-09-16T01:15:19+00:00",
    "mint": "0xa4b0320fe6158823ce73a26300176747670b5555",
    "name": "CATE / WBNB 1%",
@@ -3288,11 +3267,10 @@
   "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5": {
    "added": "2026-08-18T18:58:32+00:00",
    "algo": 3,
-   "attempts": 18,
-   "baseline": 38461.879858300315,
-   "baseline_ts": "2026-12-18T12:28:50+00:00",
+   "attempts": 19,
+   "baseline": 17449.044946309943,
+   "baseline_ts": "2026-12-25T15:14:27+00:00",
    "buyer_hist": [
-    5,
     4,
     2,
     29,
@@ -3627,16 +3605,17 @@
     28,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 4456.799999999999,
+   "last_age_h": 4464.0,
    "last_candles": 168,
-   "last_liq": 3176227.6822,
-   "last_try": "2026-12-18T12:28:50+00:00",
+   "last_liq": 3143127.5443,
+   "last_try": "2026-12-25T15:14:27+00:00",
    "mint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
    "name": "MU / USDC",
    "src": "top10",
-   "tries": 18
+   "tries": 19
   },
   "25jG2JqSxebxcgFX9SXvf8XVFA4sHcvobJg8LXTSTqcb": {
    "added": "2026-08-20T01:53:40+00:00",
@@ -3981,7 +3960,7 @@
     0,
     0
    ],
-   "last_age_h": 3052.8,
+   "last_age_h": 3062.3999999999996,
    "last_candles": 1,
    "last_liq": 22160.9175,
    "last_try": "2026-12-25T00:51:33+00:00",
@@ -3997,7 +3976,6 @@
    "baseline": 1.2211027864525013,
    "baseline_ts": "2026-12-18T17:51:01+00:00",
    "buyer_hist": [
-    1,
     1,
     0,
     0,
@@ -4332,11 +4310,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 3110.3999999999996,
+   "last_age_h": 3120.0,
    "last_candles": 109,
-   "last_liq": 10964.9979,
+   "last_liq": 10801.0216,
    "last_try": "2026-12-18T17:51:01+00:00",
    "mint": "7fDdLy2rmQKsPCkqUXEd1mN7yDfEzArc4VrctWmfkJBK",
    "name": "Z500 / SOL",
@@ -4687,7 +4666,7 @@
     0
    ],
    "chain": "solana",
-   "last_age_h": 2085.6000000000004,
+   "last_age_h": 2092.8,
    "last_candles": 1,
    "last_liq": 33437.1026,
    "last_try": "2026-12-24T07:14:48+00:00",
@@ -5039,7 +5018,7 @@
     0,
     0
    ],
-   "last_age_h": 3072.0,
+   "last_age_h": 3079.2000000000003,
    "last_candles": 2,
    "last_liq": 11212.9975,
    "last_try": "2026-12-25T07:32:26+00:00",
@@ -5055,7 +5034,6 @@
    "baseline": 92.58172490920036,
    "baseline_ts": "2026-12-25T00:51:26+00:00",
    "buyer_hist": [
-    22,
     9,
     24,
     9,
@@ -5390,11 +5368,12 @@
     29,
     14,
     22,
-    12
+    12,
+    20
    ],
-   "last_age_h": 10125.599999999999,
+   "last_age_h": 10132.8,
    "last_candles": 168,
-   "last_liq": 427662.2998,
+   "last_liq": 430576.147,
    "last_try": "2026-12-25T00:51:26+00:00",
    "mint": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
    "name": "hyUSD / USDC",
@@ -5404,11 +5383,10 @@
   "5Jm4GnWPt62kphmhEET6rjzzFjvsfNxNqdpEuGwp2U9q": {
    "added": "2026-08-17T22:32:38+00:00",
    "algo": 3,
-   "attempts": 17,
-   "baseline": 1.6236381630092627,
-   "baseline_ts": "2026-12-18T12:28:52+00:00",
+   "attempts": 18,
+   "baseline": 1.5977463308673685,
+   "baseline_ts": "2026-12-25T15:14:32+00:00",
    "buyer_hist": [
-    0,
     0,
     2,
     4,
@@ -5743,15 +5721,16 @@
     0,
     1,
     0,
-    2
+    2,
+    1
    ],
-   "last_age_h": 3112.7999999999997,
-   "last_candles": 150,
-   "last_liq": 13705.5969,
-   "last_try": "2026-12-18T12:28:52+00:00",
+   "last_age_h": 3120.0,
+   "last_candles": 135,
+   "last_liq": 13825.9261,
+   "last_try": "2026-12-25T15:14:32+00:00",
    "mint": "RmtMAYVTTFv2iK9muMrXEoAnSSsZPPgRPbqZCKwNDYk",
    "name": "EYE / SOL",
-   "tries": 18
+   "tries": 19
   },
   "5KkCjW4KGEVxNcxCnESMnM8U1FxajexKJaPVXwKUBtST": {
    "added": "2026-09-22T10:01:09+00:00",
@@ -6097,7 +6076,7 @@
     0
    ],
    "chain": "solana",
-   "last_age_h": 2253.6000000000004,
+   "last_age_h": 2260.8,
    "last_candles": 1,
    "last_liq": 48244.5449,
    "last_try": "2026-09-22T10:01:11+00:00",
@@ -6449,7 +6428,7 @@
     0,
     0
    ],
-   "last_age_h": 3091.2000000000003,
+   "last_age_h": 3098.3999999999996,
    "last_candles": 1,
    "last_liq": 35751.4309,
    "last_try": "2026-08-18T13:13:49+00:00",
@@ -6801,7 +6780,7 @@
     0
    ],
    "chain": "solana",
-   "last_age_h": 2400.0,
+   "last_age_h": 2409.6000000000004,
    "last_candles": 1,
    "last_liq": 35199.1856,
    "last_try": "2026-09-16T06:35:04+00:00",
@@ -7153,7 +7132,7 @@
     0,
     0
    ],
-   "last_age_h": 3100.7999999999997,
+   "last_age_h": 3108.0,
    "last_candles": 1,
    "last_liq": 9286.0601,
    "last_try": "2026-08-18T03:13:58+00:00",
@@ -7504,7 +7483,7 @@
     0,
     0
    ],
-   "last_age_h": 3072.0,
+   "last_age_h": 3079.2000000000003,
    "last_candles": 1,
    "last_liq": 17893.4714,
    "last_try": "2026-08-31T22:16:44+00:00",
@@ -7520,7 +7499,6 @@
    "baseline": 0.03677245157230474,
    "baseline_ts": "2026-12-20T14:45:45+00:00",
    "buyer_hist": [
-    0,
     0,
     0,
     0,
@@ -7855,11 +7833,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 3091.2000000000003,
+   "last_age_h": 3100.7999999999997,
    "last_candles": 27,
-   "last_liq": 5759.2733,
+   "last_liq": 5709.0377,
    "last_try": "2026-12-20T14:45:45+00:00",
    "mint": "DLYQBXkRo43Ct96fd9Cr7y5tZP5yQKUBLMTZU92epump",
    "name": "67coin / SOL",
@@ -8208,7 +8187,7 @@
     0,
     0
    ],
-   "last_age_h": 3074.3999999999996,
+   "last_age_h": 3081.6000000000004,
    "last_candles": 1,
    "last_liq": 8624.8918,
    "last_try": "2026-09-01T00:38:37+00:00",
@@ -8560,7 +8539,7 @@
     0,
     0
    ],
-   "last_age_h": 3055.2,
+   "last_age_h": 3062.3999999999996,
    "last_candles": 2,
    "last_liq": 6519.7869,
    "last_try": "2026-12-25T00:51:31+00:00",
@@ -8576,7 +8555,6 @@
    "baseline": 2.887054369854818,
    "baseline_ts": "2026-12-25T07:32:22+00:00",
    "buyer_hist": [
-    1,
     5,
     3,
     2,
@@ -8911,11 +8889,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 3297.6000000000004,
+   "last_age_h": 3304.7999999999997,
    "last_candles": 168,
-   "last_liq": 35705.7751,
+   "last_liq": 35396.7445,
    "last_try": "2026-12-25T07:32:22+00:00",
    "mint": "9sfCHMLWSVy6MD6zr7pR1gD3qbT7C6K1E3dMf2ZBpump",
    "name": "LAYOOO / SOL",
@@ -9264,7 +9243,7 @@
     0,
     0
    ],
-   "last_age_h": 3072.0,
+   "last_age_h": 3079.2000000000003,
    "last_candles": 1,
    "last_liq": 9137.9303,
    "last_try": "2026-09-01T10:31:29+00:00",
@@ -9616,7 +9595,7 @@
     0,
     0
    ],
-   "last_age_h": 3062.3999999999996,
+   "last_age_h": 3069.6000000000004,
    "last_candles": 1,
    "last_liq": 54290.0959,
    "last_try": "2026-09-01T10:31:30+00:00",
@@ -9968,7 +9947,7 @@
     0,
     0
    ],
-   "last_age_h": 3064.8,
+   "last_age_h": 3072.0,
    "last_candles": 1,
    "last_liq": 6074.7481,
    "last_try": "2026-09-01T18:37:27+00:00",
@@ -10320,7 +10299,7 @@
     0,
     0
    ],
-   "last_age_h": 3074.3999999999996,
+   "last_age_h": 3081.6000000000004,
    "last_candles": 1,
    "last_liq": 6225.6245,
    "last_try": "2026-09-01T21:23:56+00:00",
@@ -10332,11 +10311,10 @@
   "CD5HDt23sjGud5VTWsv51BMPey2Qf9qH5cyswWmjBDdq": {
    "added": "2026-08-18T03:13:53+00:00",
    "algo": 3,
-   "attempts": 17,
-   "baseline": 3.5268430651958544,
-   "baseline_ts": "2026-12-18T12:28:54+00:00",
+   "attempts": 18,
+   "baseline": 2.0263106118150036,
+   "baseline_ts": "2026-12-25T15:14:29+00:00",
    "buyer_hist": [
-    21,
     5,
     4,
     4,
@@ -10671,15 +10649,16 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
-   "last_age_h": 3108.0,
+   "last_age_h": 3115.2000000000003,
    "last_candles": 168,
-   "last_liq": 51249.7771,
-   "last_try": "2026-12-18T12:28:54+00:00",
+   "last_liq": 49767.6459,
+   "last_try": "2026-12-25T15:14:29+00:00",
    "mint": "zj1jpp7QMveWHLs61vL9KMZf254KvW7j4AAmBF8ry2k",
    "name": "BULLSHIT / SOL",
-   "tries": 17
+   "tries": 18
   },
   "CVezoqGACzufXG6mwjgbPqae2bffVZL6DR1NTqPLQcEw": {
    "added": "2026-11-28T01:30:05+00:00",
@@ -10763,10 +10742,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "solana",
-   "last_age_h": 655.2,
+   "last_age_h": 662.4000000000001,
    "last_candles": 1,
    "last_liq": 6076.0289,
    "last_try": "2026-11-28T01:30:12+00:00",
@@ -10782,7 +10762,6 @@
    "baseline": 5.393908910659535,
    "baseline_ts": "2026-12-20T14:45:44+00:00",
    "buyer_hist": [
-    0,
     0,
     0,
     0,
@@ -11117,11 +11096,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 3072.0,
+   "last_age_h": 3079.2000000000003,
    "last_candles": 64,
-   "last_liq": 10632.8207,
+   "last_liq": 10398.7328,
    "last_try": "2026-12-20T14:45:44+00:00",
    "mint": "5CtD6uGSjSXj4jmGZZ3eBjymfvekinm2ksinCtaXTRiX",
    "name": "UMPALUMPA / SOL",
@@ -11131,11 +11111,10 @@
   "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt": {
    "added": "2026-08-18T18:58:28+00:00",
    "algo": 3,
-   "attempts": 16,
-   "baseline": 7751.952323178173,
-   "baseline_ts": "2026-12-18T12:28:56+00:00",
+   "attempts": 17,
+   "baseline": 6509.119614535553,
+   "baseline_ts": "2026-12-25T15:14:31+00:00",
    "buyer_hist": [
-    53,
     847,
     768,
     111,
@@ -11470,16 +11449,17 @@
     80,
     26,
     112,
-    11
+    11,
+    3
    ],
-   "last_age_h": 4696.799999999999,
+   "last_age_h": 4706.4,
    "last_candles": 168,
-   "last_liq": 808862.2263,
-   "last_try": "2026-12-18T12:28:56+00:00",
+   "last_liq": 810372.8016,
+   "last_try": "2026-12-25T15:14:31+00:00",
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "name": "SPCX / USDC",
    "src": "top8",
-   "tries": 16
+   "tries": 17
   },
   "CtGhbrs9jXLc1M4MYRA8SxRQc5kBUUNVmNaGZ4ZQjAgf": {
    "added": "2026-08-17T23:30:29+00:00",
@@ -11824,7 +11804,7 @@
     0,
     0
    ],
-   "last_age_h": 3103.2000000000003,
+   "last_age_h": 3112.7999999999997,
    "last_candles": 1,
    "last_liq": 12179.6839,
    "last_try": "2026-08-18T03:14:01+00:00",
@@ -11839,7 +11819,6 @@
    "baseline": 3818.3998386837443,
    "baseline_ts": "2026-12-19T06:18:58+00:00",
    "buyer_hist": [
-    209,
     57,
     33,
     51,
@@ -12174,11 +12153,12 @@
     28,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 4015.2000000000003,
+   "last_age_h": 4022.3999999999996,
    "last_candles": 168,
-   "last_liq": 1902453.5504,
+   "last_liq": 1846473.1811,
    "last_try": "2026-12-19T06:18:58+00:00",
    "mint": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
    "name": "SKHY / USDC",
@@ -12528,7 +12508,7 @@
     0,
     0
    ],
-   "last_age_h": 3072.0,
+   "last_age_h": 3079.2000000000003,
    "last_candles": 1,
    "last_liq": 9230.6817,
    "last_try": "2026-09-02T01:26:26+00:00",
@@ -12544,7 +12524,6 @@
    "baseline": 1.0112168951227636,
    "baseline_ts": "2026-12-21T01:34:40+00:00",
    "buyer_hist": [
-    0,
     0,
     0,
     0,
@@ -12879,11 +12858,12 @@
     0,
     0,
     0,
-    0
+    0,
+    1
    ],
-   "last_age_h": 3076.7999999999997,
+   "last_age_h": 3086.3999999999996,
    "last_candles": 15,
-   "last_liq": 5531.4073,
+   "last_liq": 5488.6166,
    "last_try": "2026-12-21T01:34:40+00:00",
    "mint": "7g2xyrq9Fk1TvFiqqcmLJAQ9jAtfHobmrdzzM9Dp2SpV",
    "name": "CLUG / SOL",
@@ -12897,7 +12877,6 @@
    "baseline": 1.0191060707385824,
    "baseline_ts": "2026-12-19T06:19:00+00:00",
    "buyer_hist": [
-    0,
     0,
     0,
     2,
@@ -13232,11 +13211,12 @@
     0,
     6,
     5,
+    0,
     0
    ],
-   "last_age_h": 3110.3999999999996,
+   "last_age_h": 3117.6000000000004,
    "last_candles": 168,
-   "last_liq": 7946.8921,
+   "last_liq": 7854.2752,
    "last_try": "2026-12-19T06:19:00+00:00",
    "mint": "7MQSupJTpY31HGChEHUAsS1pQhLSrHS5CCsB9bnaN3eS",
    "name": "Z / SOL",
@@ -13250,7 +13230,6 @@
    "baseline": 0.4199947910085332,
    "baseline_ts": "2026-12-20T14:45:49+00:00",
    "buyer_hist": [
-    0,
     0,
     0,
     0,
@@ -13585,11 +13564,12 @@
     1,
     0,
     0,
+    0,
     0
    ],
-   "last_age_h": 3067.2,
+   "last_age_h": 3074.3999999999996,
    "last_candles": 67,
-   "last_liq": 10419.1642,
+   "last_liq": 10391.4499,
    "last_try": "2026-12-20T14:45:49+00:00",
    "mint": "FtXH4AAgR8KMBR8zDfTfHnYdSStw2Am3iwq8TpoHpump",
    "name": "Intismeran / SOL",
@@ -13603,7 +13583,6 @@
    "baseline": 176.82892651598115,
    "baseline_ts": "2026-12-19T06:19:02+00:00",
    "buyer_hist": [
-    25,
     16,
     9,
     9,
@@ -13938,11 +13917,12 @@
     3,
     4,
     3,
-    3
+    3,
+    2
    ],
-   "last_age_h": 3153.6000000000004,
+   "last_age_h": 3163.2000000000003,
    "last_candles": 168,
-   "last_liq": 209794.4873,
+   "last_liq": 209300.7613,
    "last_try": "2026-12-19T06:19:02+00:00",
    "mint": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
    "name": "CYBERLEEK / SOL",
@@ -14292,7 +14272,7 @@
     0,
     0
    ],
-   "last_age_h": 3086.3999999999996,
+   "last_age_h": 3093.6000000000004,
    "last_candles": 1,
    "last_liq": 7417.8231,
    "last_try": "2026-08-18T17:54:39+00:00",
@@ -14645,7 +14625,7 @@
     0
    ],
    "chain": "solana",
-   "last_age_h": 2253.6000000000004,
+   "last_age_h": 2260.8,
    "last_candles": 1,
    "last_liq": 27693.8755,
    "last_try": "2026-12-10T05:58:03+00:00",
@@ -14663,7 +14643,6 @@
    "buyer_hist": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -14948,6 +14927,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -14998,9 +14978,9 @@
     0,
     0
    ],
-   "last_age_h": 3124.7999999999997,
+   "last_age_h": 3132.0,
    "last_candles": 71,
-   "last_liq": 11049.6235,
+   "last_liq": 11685.2983,
    "last_try": "2026-12-20T14:45:42+00:00",
    "mint": "2WDjdDj6W1PJpQ8ea4nXZ95VFKNko18DtGYzqUuipump",
    "name": "BILLY / SOL",
@@ -15339,10 +15319,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "chain": "solana",
-   "last_age_h": 2023.1999999999998,
+   "last_age_h": 2030.3999999999999,
    "last_candles": 0,
    "last_liq": 6689.2082,
    "last_try": "2026-12-20T19:12:05+00:00",
@@ -15358,7 +15339,6 @@
    "baseline": 2.8266737081880073,
    "baseline_ts": "2026-12-20T14:45:40+00:00",
    "buyer_hist": [
-    1,
     1,
     0,
     2,
@@ -15693,11 +15673,12 @@
     3,
     2,
     1,
-    2
+    2,
+    3
    ],
-   "last_age_h": 3220.7999999999997,
+   "last_age_h": 3228.0,
    "last_candles": 168,
-   "last_liq": 55382.8151,
+   "last_liq": 55350.2911,
    "last_try": "2026-12-20T14:45:40+00:00",
    "mint": "EkcTa8n14fXcHdfvZqCg72cTCutJnnKb19vcHwKTpump",
    "name": "Qenis / SOL",
@@ -15706,7 +15687,7 @@
   },
   "J9no8bFjmZH3G56FewfvQA24PKAWJa31eKB9NmddXw3b": {
    "added": "2026-08-18T21:02:33+00:00",
-   "attempts": 61,
+   "attempts": 62,
    "baseline": null,
    "baseline_ts": null,
    "buyer_hist": [
@@ -16047,10 +16028,10 @@
     0,
     0
    ],
-   "last_age_h": 3081.6000000000004,
+   "last_age_h": 3091.2000000000003,
    "last_candles": 3,
    "last_liq": 31753.3197,
-   "last_try": "2026-12-25T07:32:24+00:00",
+   "last_try": "2026-12-25T15:14:34+00:00",
    "mint": "9sK24m1RUKV7ppD3Ni6FWCgtzHxsEpiLWDonHnSKBAGS",
    "name": "TONY / SOL",
    "src": "new",
@@ -16399,7 +16380,7 @@
     0,
     0
    ],
-   "last_age_h": 3067.2,
+   "last_age_h": 3076.7999999999997,
    "last_candles": 1,
    "last_liq": 335876.9844,
    "last_try": "2026-09-02T15:20:09+00:00",
@@ -16751,7 +16732,7 @@
     0,
     0
    ],
-   "last_age_h": 3074.3999999999996,
+   "last_age_h": 3081.6000000000004,
    "last_candles": 1,
    "last_liq": 15319.6149,
    "last_try": "2026-09-02T15:20:11+00:00",
@@ -17104,7 +17085,7 @@
     0
    ],
    "chain": "solana",
-   "last_age_h": 2241.6000000000004,
+   "last_age_h": 2248.8,
    "last_candles": 1,
    "last_liq": 28145.1403,
    "last_try": "2026-09-22T21:56:54+00:00",
